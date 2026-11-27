@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact and Pre-Orders | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="contact">
+  <header>
+    <img src="images/bakery-logo_c.png" alt="North Star Bakery logo: a brown loaf of bread outlined around a tan wheat sprig, with the bakery name below" width="120">
+    <h1>Contact and Pre-Orders</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Send Us a Request</h2>
+      <p>Fill out the form to reserve bread, order a cake, or ask us a question. We reply within one business day.</p>
+      <p id="form-success" role="status" hidden></p>
+      <div id="saved-box" hidden>
+        <h3>Your Saved Items</h3>
+        <p>These come from your list on the <a href="products.html">Products page</a> and are added to your request below.</p>
+        <ul id="saved-list"></ul>
+        <button type="button" id="add-favorites">Add saved items to my request</button>
+      </div>
+      <form id="preorder-form" action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Your Information</legend>
+          <p>
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required minlength="2" maxlength="60" autocomplete="name" aria-describedby="name-error">
+            <span class="error-message" id="name-error" aria-live="polite"></span>
+          </p>
+          <p>
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" required autocomplete="email" aria-describedby="email-error">
+            <span class="error-message" id="email-error" aria-live="polite"></span>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Request</legend>
+          <p>
+            <label for="request-type">Request type</label>
+            <select id="request-type" name="request-type" required>
+              <option value="">Choose one</option>
+              <option value="pre-order">Pre-order</option>
+              <option value="question">General question</option>
+            </select>
+          </p>
+          <p>
+            <label for="pickup-date">Pickup date</label>
+            <input type="date" id="pickup-date" name="pickup-date" required>
+          </p>
+          <p>
+            <label for="item-details">Item details (what, how many, any custom wording)</label>
+            <textarea id="item-details" name="item-details" rows="4" required maxlength="500"></textarea>
+          </p>
+          <p>
+            <label for="allergies">Allergy notes (optional)</label>
+            <textarea id="allergies" name="allergies" rows="3" maxlength="300"></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+            <label class="checkbox-label" for="remember">
+              <input type="checkbox" id="remember" name="remember">
+              Remember my name and email on this device
+            </label>
+          </p>
+
+        <button type="submit">Send Request</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Location</h2>
+      <address>
+        North Star Bakery<br>
+        123 Maple Street, North Star Square<br>
+        Two blocks from the Maple Street bus stop
+      </address>
+    </section>
+
+    <section>
+      <h2>Hours of Operation</h2>
+      <ul>
+        <li>Monday: Closed</li>
+        <li>Tuesday to Saturday: 6:30 a.m. to 5:00 p.m.</li>
+        <li>Sunday: 7:00 a.m. to 1:00 p.m.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>North Star Bakery, 123 Maple Street, North Star Square</p>
+    <p>&copy; 2026 North Star Bakery</p>
+  </footer>
+</body>
+</html>

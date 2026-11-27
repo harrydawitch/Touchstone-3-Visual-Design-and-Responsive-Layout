@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="products">
+  <header>
+    <img src="images/bakery-logo_c.png" alt="North Star Bakery logo: a brown loaf of bread outlined around a tan wheat sprig, with the bakery name below" width="120">
+    <h1>Our Bakes</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" aria-current="page">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="filters">
+      <h2>Browse by Category</h2>
+      <div class="filter-bar" role="group" aria-label="Filter products by category">
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="breads" aria-pressed="false">Breads</button>
+        <button type="button" class="filter-btn" data-filter="pastries" aria-pressed="false">Pastries</button>
+        <button type="button" class="filter-btn" data-filter="cakes" aria-pressed="false">Cakes</button>
+      </div>
+      <p id="filter-status" aria-live="polite"></p>
+      <p><span id="saved-summary">No saved items yet.</span> <button type="button" id="clear-saved">Clear my list</button> <a href="contact.html">Pre-order my list</a></p>
+    </section>
+
+    <section data-category="breads">
+      <h2>Breads</h2>
+      <img src="images/bakery-bread_c.png" alt="Rustic loaves behind glass in a bakery case, including a seeded loaf with a dark scored crust" width="400">
+      <p>Our loaves rise slowly overnight, which gives them their open crumb and deeper flavor. Prices range from $6 to $9.</p>
+      <div class="product-grid">
+        <article class="product" data-id="country-sourdough">
+          <h3>Country Sourdough</h3>
+          <p>Tangy and chewy, with a thick golden crust.</p>
+          <button type="button" class="save-btn" aria-pressed="false">Save to my list</button>
+        </article>
+        <article class="product" data-id="whole-wheat-loaf">
+          <h3>Whole Wheat Sandwich Loaf</h3>
+          <p>Soft enough for school lunches, sturdy enough for toast.</p>
+          <button type="button" class="save-btn" aria-pressed="false">Save to my list</button>
+        </article>
+      </div>
+    </section>
+
+    <section data-category="pastries">
+      <h2>Pastries</h2>
+      <p>Baked in small batches starting at 4 a.m. Prices range from $3 to $5.</p>
+      <div class="product-grid">
+        <article class="product" data-id="butter-croissant">
+          <h3>Butter Croissant</h3>
+          <p>Flaky layers, made with cultured butter.</p>
+          <button type="button" class="save-btn" aria-pressed="false">Save to my list</button>
+        </article>
+        <article class="product" data-id="fruit-danish">
+          <h3>Seasonal Fruit Danish</h3>
+          <p>Topped with whatever our local growers bring in that week.</p>
+          <button type="button" class="save-btn" aria-pressed="false">Save to my list</button>
+        </article>
+        <article class="product" data-id="chocolate-cookie">
+          <h3>Chocolate Chunk Cookie</h3>
+          <p>Thick, crisp at the edges, and soft in the middle.</p>
+          <button type="button" class="save-btn" aria-pressed="false">Save to my list</button>
+        </article>
+      </div>
+    </section>
+
+    <section data-category="cakes">
+      <h2>Cakes</h2>
+      <p>Choose a ready-made cake from the case or request a custom design at least 72 hours ahead. Prices range from $28 to $85 depending on size.</p>
+      <div class="product-grid">
+        <article class="product" data-id="honey-lemon-cake">
+          <h3>Honey Lemon Cake</h3>
+          <p>Light, bright, and a favorite for family birthdays.</p>
+          <button type="button" class="save-btn" aria-pressed="false">Save to my list</button>
+        </article>
+        <article class="product" data-id="custom-cake">
+          <h3>Custom Celebration Cake</h3>
+          <p>Tell us your theme and flavors through the <a href="contact.html">pre-order form</a>.</p>
+          <button type="button" class="save-btn" aria-pressed="false">Save to my list</button>
+        </article>
+      </div>
+    </section>
+
+    <section data-category="breads">
+      <h2>Our Signature Loaf</h2>
+      <figure>
+        <img src="images/bakery-signature-loaf_c.png" alt="Round loaf with a dark, flour-dusted crust resting on a white and tan checked kitchen towel" width="400">
+        <figcaption>The North Star Signature Loaf: a hearty round with a dark, flour-dusted crust, baked fresh each morning.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>North Star Bakery, 123 Maple Street, North Star Square</p>
+    <p>&copy; 2026 North Star Bakery</p>
+  </footer>
+</body>
+</html>
