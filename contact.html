@@ -25,7 +25,7 @@
     <section>
       <h2>Send Us a Request</h2>
       <p>Fill out the form to reserve bread, order a cake, or ask us a question. We reply within one business day.</p>
-      <p id="form-success" role="status" hidden></p>
+      <p id="form-success" class="form-success" role="status" hidden></p>
       <div id="saved-box" hidden>
         <h3>Your Saved Items</h3>
         <p>These come from your list on the <a href="products.html">Products page</a> and are added to your request below.</p>
@@ -51,19 +51,22 @@
           <legend>Your Request</legend>
           <p>
             <label for="request-type">Request type</label>
-            <select id="request-type" name="request-type" required>
+            <select id="request-type" name="request-type" required aria-describedby="request-type-error">
               <option value="">Choose one</option>
               <option value="pre-order">Pre-order</option>
               <option value="question">General question</option>
             </select>
+            <span class="error-message" id="request-type-error" aria-live="polite"></span>
           </p>
           <p>
             <label for="pickup-date">Pickup date</label>
-            <input type="date" id="pickup-date" name="pickup-date" required>
+            <input type="date" id="pickup-date" name="pickup-date" required aria-describedby="pickup-date-error">
+            <span class="error-message" id="pickup-date-error" aria-live="polite"></span>
           </p>
           <p>
             <label for="item-details">Item details (what, how many, any custom wording)</label>
-            <textarea id="item-details" name="item-details" rows="4" required maxlength="500"></textarea>
+            <textarea id="item-details" name="item-details" rows="4" required maxlength="500" aria-describedby="item-details-error"></textarea>
+            <span class="error-message" id="item-details-error" aria-live="polite"></span>
           </p>
           <p>
             <label for="allergies">Allergy notes (optional)</label>
